@@ -1,5 +1,5 @@
 const festivalData = {
-  "last_updated": "2026-11-23 15:42:10 KST",
+  "last_updated": "2026-11-30 16:14:23 KST",
   "items": [
     {
       "contentid": "3481597",
@@ -122,26 +122,6 @@ const festivalData = {
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
-      "contentid": "3492276",
-      "title": "2026 문화가 있는 날",
-      "eventstartdate": "20260401",
-      "eventenddate": "20261129",
-      "addr1": "인천광역시 제물포구 송현동",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/82/4055582_image2_1.png",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
-      "contentid": "293030",
-      "title": "안성 남사당바우덕이 풍물단 상설 공연 ‘곰뱅이텄다’",
-      "eventstartdate": "20260404",
-      "eventenddate": "20261129",
-      "addr1": "경기도 안성시 보개면 남사당로 198-2",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/32/4039532_image2_1.jpg",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
       "contentid": "4058556",
       "title": "컬처라운지 경기, 장(場)",
       "eventstartdate": "20260418",
@@ -212,16 +192,6 @@ const festivalData = {
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
-      "contentid": "2987791",
-      "title": "2026 DMZ OPEN Festival",
-      "eventstartdate": "20261012",
-      "eventenddate": "20261129",
-      "addr1": "경기도 파주시 문산읍 임진각로 148-40",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/23/4116823_image2_1.jpg",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
       "contentid": "4127713",
       "title": "《소장품, 시대의 장면들》",
       "eventstartdate": "20261016",
@@ -229,16 +199,6 @@ const festivalData = {
       "addr1": "서울특별시 종로구 동숭길 3 (동숭동)",
       "type": "festival",
       "firstimage": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
-      "contentid": "3468240",
-      "title": "전라관찰사의 탄생",
-      "eventstartdate": "20261018",
-      "eventenddate": "20261129",
-      "addr1": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/62/4123062_image2_1.jpg",
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
@@ -282,16 +242,6 @@ const festivalData = {
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
-      "contentid": "3396705",
-      "title": "울산문화박람회",
-      "eventstartdate": "20261126",
-      "eventenddate": "20261129",
-      "addr1": "울산광역시 울주군 삼남읍 울산역로 255",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/24/4144124_image2_1.jpg",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
       "contentid": "3437916",
       "title": "크리스마스 빌리지 부산 2026",
       "eventstartdate": "20261126",
@@ -299,16 +249,6 @@ const festivalData = {
       "addr1": "부산광역시 해운대구 수영강변대로 120 (우동)",
       "type": "festival",
       "firstimage": "https://tong.visitkorea.or.kr/cms/resource/49/4130849_image2_1.png",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
-      "contentid": "2853386",
-      "title": "2026 단단단페스티벌",
-      "eventstartdate": "20261126",
-      "eventenddate": "20261128",
-      "addr1": "강원특별자치도 강릉시 단오장길 1 (노암동)",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/82/4124982_image2_1.jpg",
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
@@ -322,16 +262,6 @@ const festivalData = {
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
-      "contentid": "4111479",
-      "title": "제3회 추도 섬 영화제",
-      "eventstartdate": "20261127",
-      "eventenddate": "20261129",
-      "addr1": "경상남도 통영시 산양읍",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/10/4163310_image2_1.png",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
       "contentid": "2048902",
       "title": "해운대 빛축제",
       "eventstartdate": "20261128",
@@ -339,26 +269,6 @@ const festivalData = {
       "addr1": "부산광역시 해운대구 중동 1411-14",
       "type": "festival",
       "firstimage": "https://tong.visitkorea.or.kr/cms/resource/41/4155841_image2_1.jpg",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
-      "contentid": "3569496",
-      "title": "담그랑께 나누랑께",
-      "eventstartdate": "20261129",
-      "eventenddate": "20261129",
-      "addr1": "전북특별자치도 전주시 완산구 전라감영로 55 (중앙동4가)",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/65/4163165_image2_1.jpg",
-      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
-    },
-    {
-      "contentid": "3545306",
-      "title": "포천펫스타",
-      "eventstartdate": "20261129",
-      "eventenddate": "20261129",
-      "addr1": "경기도 포천시 신북면 아트밸리로 234",
-      "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/07/4133507_image2_1.jpg",
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
@@ -432,6 +342,16 @@ const festivalData = {
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
+      "contentid": "4178037",
+      "title": "서울한국춤페스티벌",
+      "eventstartdate": "20261207",
+      "eventenddate": "20261208",
+      "addr1": "서울특별시 중구 퇴계로34길 28 (필동2가)",
+      "type": "festival",
+      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/40/4178040_image2_1.JPG",
+      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
+    },
+    {
       "contentid": "3035607",
       "title": "광화문 마켓",
       "eventstartdate": "20261211",
@@ -492,6 +412,16 @@ const festivalData = {
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
+      "contentid": "4178087",
+      "title": "제3회 익산 크리스마스 마켓",
+      "eventstartdate": "20261218",
+      "eventenddate": "20261225",
+      "addr1": "전북특별자치도 익산시 중앙로 12-151 (중앙동2가)",
+      "type": "festival",
+      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/91/4178091_image2_1.png",
+      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
+    },
+    {
       "contentid": "3432658",
       "title": "함평 겨울빛축제",
       "eventstartdate": "20261218",
@@ -508,7 +438,7 @@ const festivalData = {
       "eventenddate": "20261223",
       "addr1": "서울특별시 강남구 테헤란로7길 22 (역삼동)",
       "type": "festival",
-      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/12/4165112_image2_1.jpg",
+      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg",
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
@@ -522,6 +452,16 @@ const festivalData = {
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
+      "contentid": "2641128",
+      "title": "수성빛예술제",
+      "eventstartdate": "20261224",
+      "eventenddate": "20270103",
+      "addr1": "대구광역시 수성구 무학로 112 (두산동)",
+      "type": "festival",
+      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/58/4173758_image2_1.JPG",
+      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
+    },
+    {
       "contentid": "2933428",
       "title": "울산 성남동 눈꽃축제",
       "eventstartdate": "20261224",
@@ -529,6 +469,36 @@ const festivalData = {
       "addr1": "울산광역시 중구 젊음의거리 15 (성남동)",
       "type": "festival",
       "firstimage": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg",
+      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
+    },
+    {
+      "contentid": "2802702",
+      "title": "포천백운계곡 동장군축제",
+      "eventstartdate": "20261224",
+      "eventenddate": "20270209",
+      "addr1": "경기도 포천시 이동면 포화로 259",
+      "type": "festival",
+      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/21/3580521_image2_1.jpg",
+      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
+    },
+    {
+      "contentid": "674023",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "eventstartdate": "20261231",
+      "eventenddate": "20270101",
+      "addr1": "강원특별자치도 강릉시 경포로 515 (안현동)",
+      "type": "festival",
+      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
+      "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
+    },
+    {
+      "contentid": "3049823",
+      "title": "제4회 겨울엔 양평",
+      "eventstartdate": "20261231",
+      "eventenddate": "20261231",
+      "addr1": "경기도 양평군 양평읍 양평시장길 11-1",
+      "type": "festival",
+      "firstimage": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image2_1.jpg",
       "description": "한국관광공사 제공 일정 · 방문 전 주최 측 공지를 확인하세요."
     },
     {
